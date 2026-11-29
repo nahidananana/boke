@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "一个清新美观且现代化的个人博客",
 
 	// 站点 URL
-	site_url: "https://xinguang.ccwu.cc",
+	site_url: "https://xinguang.de5.net/",
 
 	// 站点描述
 	description:

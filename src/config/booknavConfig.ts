@@ -76,7 +76,7 @@ export const booknavConfig: BooknavGroup[] = [
 		items: [
 			{
 				title: "星光的图库",
-				url: "https://cloudflare-imgb-ccu.pages.dev/",
+				url: "https://nahidanana.de5.net/",
 				desc: "清晰美观的 Astro 个人博客主题模板",
 				icon: "",
 				weight: 10,
