@@ -36,7 +36,7 @@ export const friendsConfig: FriendLink[] = [
 		title: "星光的图库",
 		imgurl: "https://1027.ccwu.cc/file/nana/1792750646735_1792750587993.webp",
 		desc: "一个照片仓库",
-		siteurl: "https://1027.ccwu.cc",
+		siteurl: "https://nahidanana.de5.net/",
 		tags: ["pictor"],
 		weight: 9,
 		enabled: true,
