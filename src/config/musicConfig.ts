@@ -79,6 +79,15 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 				lrc: "",
 			},
 
+            {
+				name: "이진아 - Target for love",
+				artist: "이진아",
+				url: "https://nahidanana.de5.net/file/music/1796013908041_이진아_-_Target_for_love.mp3",
+				cover: "https://nahidanana.de5.net/file/music/1796014041355_109951167830494143.webp",
+				lrc: "https://nahidanana.de5.net/file/music/1796013919875_이진아_-_Target_for_love.lrc",
+			},
+
+
 
 
 		],
